@@ -1,0 +1,8 @@
+{
+  "name": "prepa-next-gen-api",
+  "version": "1.0.0",
+  "description": "API pour Zoho Flow",
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
